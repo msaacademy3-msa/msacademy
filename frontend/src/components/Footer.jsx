@@ -126,9 +126,12 @@ export function Footer({ settings }) {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/60 sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/65 sm:flex-row">
           <p>
             © {new Date().getFullYear()} {schoolName}, Musaila Khurd (Khukhundu), Deoria.
+          </p>
+          <p className="font-semibold text-academy-goldLight">
+            Developed by Er Namish Srivastava
           </p>
           <p>CBSE-Pattern English Medium School • {motto}</p>
         </div>

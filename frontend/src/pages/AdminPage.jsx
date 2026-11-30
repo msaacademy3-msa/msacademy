@@ -292,6 +292,9 @@ export function AdminPage() {
             </Link>
             <span>MongoDB Atlas Ready</span>
           </div>
+          <p className="mt-3 text-center text-[11px] font-semibold text-academy-indigo/80">
+            Developed by Er Namish Srivastava
+          </p>
         </motion.div>
       </div>
     );
@@ -847,6 +850,11 @@ export function AdminPage() {
           )}
         </div>
       </main>
+      <footer className="mt-8 border-t border-academy-indigo/10 bg-academy-indigoDeep py-5 text-center text-xs text-white/75">
+        <p className="font-semibold text-academy-goldLight">
+          Developed by Er Namish Srivastava
+        </p>
+      </footer>
     </div>
   );
 }
