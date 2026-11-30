@@ -46,23 +46,23 @@ export function Footer({ settings }) {
                 </a>
               </li>
               <li>
-                <a href="#motto" className="hover:text-academy-goldLight">
-                  Crest &amp; Motto
+                <a href="#notices" className="hover:text-academy-goldLight">
+                  School Notice Board
+                </a>
+              </li>
+              <li>
+                <a href="#about" className="hover:text-academy-goldLight">
+                  About &amp; Purpose
                 </a>
               </li>
               <li>
                 <a href="#academics" className="hover:text-academy-goldLight">
-                  Academics &amp; Notices
+                  Academics &amp; Standards
                 </a>
               </li>
               <li>
-                <a href="#campus" className="hover:text-academy-goldLight">
-                  Campus &amp; Facilities
-                </a>
-              </li>
-              <li>
-                <a href="#activities" className="hover:text-academy-goldLight">
-                  Student Activities
+                <a href="#contact" className="hover:text-academy-goldLight">
+                  Admissions &amp; Contact
                 </a>
               </li>
               <li>

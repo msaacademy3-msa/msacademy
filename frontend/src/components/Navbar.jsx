@@ -7,11 +7,10 @@ import { SCHOOL_INFO } from '../data/school';
 const NAV_LINKS = [
   { label: 'Home', href: '#top' },
   { label: 'Branches', href: '#branches' },
-  { label: 'Motto', href: '#motto' },
+  { label: 'Notices', href: '#notices' },
+  { label: 'About', href: '#about' },
   { label: 'Academics', href: '#academics' },
-  { label: 'Campus', href: '#campus' },
-  { label: 'Activities', href: '#activities' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Admissions', href: '#contact' },
 ];
 
 export function Navbar({ onOpenAdmission, settings }) {
@@ -58,12 +57,12 @@ export function Navbar({ onOpenAdmission, settings }) {
           </div>
         </a>
 
-        <nav aria-label="Primary navigation" className="hidden items-center gap-6 lg:flex">
+        <nav aria-label="Primary navigation" className="hidden items-center gap-7 lg:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-xs font-bold uppercase tracking-[0.14em] text-white/85 transition-colors hover:text-academy-goldLight"
+              className="text-xs font-bold uppercase tracking-[0.15em] text-white/85 transition-colors hover:text-academy-goldLight"
             >
               {link.label}
             </a>

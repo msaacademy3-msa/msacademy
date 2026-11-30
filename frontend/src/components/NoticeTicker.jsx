@@ -18,7 +18,7 @@ export function NoticeTicker({ notices = [] }) {
             {doubled.map((item, idx) => (
               <a
                 key={`${item._id || item.title}-${idx}`}
-                href="#academics"
+                href="#notices"
                 className="inline-flex items-center gap-2.5 text-xs font-semibold text-white/95 transition-colors hover:text-academy-goldLight sm:text-sm"
               >
                 <span className="rounded-full bg-academy-gold/20 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-academy-goldLight">

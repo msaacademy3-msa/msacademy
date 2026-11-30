@@ -2,11 +2,11 @@ import { useState, useEffect } from 'react';
 import { Navbar } from '../components/Navbar';
 import { HeroSection } from '../components/HeroSection';
 import { NoticeTicker } from '../components/NoticeTicker';
-import { StatsAndMotto } from '../components/StatsAndMotto';
 import { BranchesSection } from '../components/BranchesSection';
-import { AcademicsSection } from '../components/AcademicsSection';
-import { CampusShowcase } from '../components/CampusShowcase';
-import { CampusLifeAndSocial } from '../components/CampusLifeAndSocial';
+import { NoticeBoardSection } from '../components/NoticeBoardSection';
+import { AboutPurposeSection } from '../components/AboutPurposeSection';
+import { StandardsAndLevelsSection } from '../components/StandardsAndLevelsSection';
+import { CommunityVoicesSection } from '../components/CommunityVoicesSection';
 import { AdmissionsSection } from '../components/AdmissionsSection';
 import { AdmissionModal } from '../components/AdmissionModal';
 import { Footer } from '../components/Footer';
@@ -58,16 +58,13 @@ export function HomePage() {
         <BranchesSection
           onSelectBranchInquiry={(branch) => openAdmission({ branch })}
         />
-        <StatsAndMotto />
-        <AcademicsSection
+        <NoticeBoardSection notices={homeData.notices} />
+        <AboutPurposeSection onOpenAdmission={() => openAdmission()} />
+        <StandardsAndLevelsSection
           onSelectGradeInquiry={(grade) => openAdmission({ grade })}
-          notices={homeData.notices}
-        />
-        <CampusShowcase />
-        <CampusLifeAndSocial
-          activities={homeData.activities}
           settings={homeData.settings}
         />
+        <CommunityVoicesSection settings={homeData.settings} />
         <AdmissionsSection
           selectedGrade={selectedGrade}
           selectedBranch={selectedBranch}
