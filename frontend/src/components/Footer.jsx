@@ -1,0 +1,138 @@
+import { Link } from 'react-router-dom';
+import { ArrowUpRight, Mail, MapPin, ShieldCheck } from 'lucide-react';
+import { SCHOOL_INFO } from '../data/school';
+
+export function Footer({ settings }) {
+  const schoolName = settings?.schoolName || SCHOOL_INFO.name;
+  const motto = settings?.motto || SCHOOL_INFO.motto;
+  const address = settings?.address || SCHOOL_INFO.fullAddress;
+  const email = settings?.email || SCHOOL_INFO.email;
+
+  return (
+    <footer className="relative overflow-hidden bg-academy-indigoDeep text-white">
+      <div className="h-1.5 w-full bg-gradient-to-r from-academy-emerald via-academy-gold to-academy-crimson" />
+
+      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+        <div className="grid gap-10 md:grid-cols-12">
+          <div className="md:col-span-5">
+            <div className="flex items-center gap-3.5">
+              <img
+                src={SCHOOL_INFO.images.logo}
+                alt="M.S. Academy Crest"
+                className="h-14 w-14 rounded-2xl border-2 border-academy-gold bg-white object-cover"
+              />
+              <div>
+                <h2 className="font-display text-2xl font-bold tracking-tight text-white">
+                  {schoolName}
+                </h2>
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-academy-goldLight">
+                  {motto}
+                </p>
+              </div>
+            </div>
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-white/75">
+              {SCHOOL_INFO.mission}
+            </p>
+          </div>
+
+          <div className="md:col-span-3">
+            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-academy-gold">
+              Quick Links
+            </h3>
+            <ul className="mt-4 space-y-2.5 text-sm text-white/80">
+              <li>
+                <a href="#branches" className="hover:text-academy-goldLight">
+                  Our 3 Branches (Deoria)
+                </a>
+              </li>
+              <li>
+                <a href="#motto" className="hover:text-academy-goldLight">
+                  Crest &amp; Motto
+                </a>
+              </li>
+              <li>
+                <a href="#academics" className="hover:text-academy-goldLight">
+                  Academics &amp; Notices
+                </a>
+              </li>
+              <li>
+                <a href="#campus" className="hover:text-academy-goldLight">
+                  Campus &amp; Facilities
+                </a>
+              </li>
+              <li>
+                <a href="#activities" className="hover:text-academy-goldLight">
+                  Student Activities
+                </a>
+              </li>
+              <li>
+                <Link
+                  to="/admin"
+                  className="inline-flex items-center gap-1.5 font-semibold text-academy-goldLight hover:underline"
+                >
+                  <ShieldCheck className="h-3.5 w-3.5" />
+                  Admin Panel Login
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="md:col-span-4">
+            <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-academy-gold">
+              Campuses &amp; Contact
+            </h3>
+            <div className="mt-4 space-y-2.5 text-sm text-white/80">
+              <p className="flex items-start gap-2.5">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-academy-gold" />
+                <span>
+                  <strong className="text-white">Mother Branch:</strong> {address}
+                </span>
+              </p>
+              <p className="pl-6 text-xs text-white/75">
+                <strong className="text-academy-goldLight">2nd Branch:</strong> Hillwoods
+                Academy, C.C. Road, Uma Nagar, Deoria
+              </p>
+              <p className="pl-6 text-xs text-white/75">
+                <strong className="text-academy-goldLight">3rd Branch:</strong> Hillwoods
+                Academy, Saket Nagar, Deoria
+              </p>
+              <p className="flex items-center gap-2.5 pt-1">
+                <Mail className="h-4 w-4 shrink-0 text-academy-gold" />
+                <a href={`mailto:${email}`} className="hover:text-white">
+                  {email}
+                </a>
+              </p>
+            </div>
+
+            <div className="mt-5 flex flex-wrap gap-2">
+              {[
+                { label: 'Justdial', href: settings?.justdialUrl || SCHOOL_INFO.links.justdial },
+                { label: 'Instagram', href: settings?.instagramUrl || SCHOOL_INFO.links.instagram },
+                { label: 'YouTube', href: settings?.youtubeUrl || SCHOOL_INFO.links.youtube },
+                { label: 'Facebook', href: settings?.facebookUrl || SCHOOL_INFO.links.facebook },
+              ].map((s) => (
+                <a
+                  key={s.label}
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 rounded-full border border-white/20 bg-white/5 px-3 py-1.5 text-xs font-semibold text-white/90 transition-colors hover:border-academy-gold hover:text-academy-goldLight"
+                >
+                  {s.label}
+                  <ArrowUpRight className="h-3 w-3" />
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/60 sm:flex-row">
+          <p>
+            © {new Date().getFullYear()} {schoolName}, Musaila Khurd (Khukhundu), Deoria.
+          </p>
+          <p>CBSE-Pattern English Medium School • {motto}</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
