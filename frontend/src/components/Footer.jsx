@@ -9,7 +9,7 @@ export function Footer({ settings }) {
   const email = settings?.email || SCHOOL_INFO.email;
 
   return (
-    <footer className="relative overflow-hidden bg-academy-indigoDeep text-white">
+    <footer className="relative overflow-hidden bg-academy-indigoDeep font-bold uppercase text-white">
       <div className="h-1.5 w-full bg-gradient-to-r from-academy-emerald via-academy-gold to-academy-crimson" />
 
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
@@ -25,12 +25,12 @@ export function Footer({ settings }) {
                 <h2 className="font-display text-2xl font-bold tracking-tight text-white">
                   {schoolName}
                 </h2>
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-academy-goldLight">
+                <p className="text-xs font-bold uppercase tracking-[0.16em] text-academy-goldLight">
                   {motto}
                 </p>
               </div>
             </div>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-white/75">
+            <p className="mt-4 max-w-md text-xs font-bold leading-relaxed text-white/80 sm:text-sm">
               {SCHOOL_INFO.mission}
             </p>
           </div>
@@ -39,7 +39,7 @@ export function Footer({ settings }) {
             <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-academy-gold">
               Quick Links
             </h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-white/80">
+            <ul className="mt-4 space-y-2.5 text-xs font-bold text-white/85 sm:text-sm">
               <li>
                 <a href="#branches" className="hover:text-academy-goldLight">
                   Our 3 Branches (Deoria)
@@ -68,7 +68,7 @@ export function Footer({ settings }) {
               <li>
                 <Link
                   to="/admin"
-                  className="inline-flex items-center gap-1.5 font-semibold text-academy-goldLight hover:underline"
+                  className="inline-flex items-center gap-1.5 font-bold text-academy-goldLight hover:underline"
                 >
                   <ShieldCheck className="h-3.5 w-3.5" />
                   Admin Panel Login
@@ -81,18 +81,18 @@ export function Footer({ settings }) {
             <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-academy-gold">
               Campuses &amp; Contact
             </h3>
-            <div className="mt-4 space-y-2.5 text-sm text-white/80">
+            <div className="mt-4 space-y-2.5 text-xs font-bold text-white/85 sm:text-sm">
               <p className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-academy-gold" />
                 <span>
                   <strong className="text-white">Mother Branch:</strong> {address}
                 </span>
               </p>
-              <p className="pl-6 text-xs text-white/75">
+              <p className="pl-6 text-xs font-bold text-white/80">
                 <strong className="text-academy-goldLight">2nd Branch:</strong> Hillwoods
                 Academy, C.C. Road, Uma Nagar, Deoria
               </p>
-              <p className="pl-6 text-xs text-white/75">
+              <p className="pl-6 text-xs font-bold text-white/80">
                 <strong className="text-academy-goldLight">3rd Branch:</strong> Hillwoods
                 Academy, Saket Nagar, Deoria
               </p>
@@ -116,7 +116,7 @@ export function Footer({ settings }) {
                   href={s.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 rounded-full border border-white/20 bg-white/5 px-3 py-1.5 text-xs font-semibold text-white/90 transition-colors hover:border-academy-gold hover:text-academy-goldLight"
+                  className="inline-flex items-center gap-1 rounded-full border border-white/25 bg-white/5 px-3 py-1.5 text-xs font-bold text-white/95 transition-colors hover:border-academy-gold hover:text-academy-goldLight"
                 >
                   {s.label}
                   <ArrowUpRight className="h-3 w-3" />
@@ -126,14 +126,27 @@ export function Footer({ settings }) {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/65 sm:flex-row">
-          <p>
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-6 text-xs font-bold uppercase text-white/75 lg:flex-row">
+          <p className="text-center lg:text-left">
             © {new Date().getFullYear()} {schoolName}, Musaila Khurd (Khukhundu), Deoria.
           </p>
-          <p className="font-semibold text-academy-goldLight">
-            Developed by Er Namish Srivastava
+
+          <div className="inline-flex flex-col items-center gap-1 rounded-2xl border-2 border-academy-gold bg-white/5 px-5 py-2.5 text-center shadow-md sm:flex-row sm:gap-3">
+            <span className="text-academy-goldLight">
+              DEVELOPED BY ER NAMISH SRIVASTAVA
+            </span>
+            <span className="hidden text-white/40 sm:inline">|</span>
+            <a
+              href="mailto:SNAMISH44@GMAIL.COM"
+              className="text-white underline decoration-academy-gold/60 underline-offset-4 hover:text-academy-goldLight"
+            >
+              SNAMISH44@GMAIL.COM
+            </a>
+          </div>
+
+          <p className="text-center lg:text-right">
+            CBSE-Pattern English Medium School • {motto}
           </p>
-          <p>CBSE-Pattern English Medium School • {motto}</p>
         </div>
       </div>
     </footer>

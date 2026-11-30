@@ -282,19 +282,25 @@ export function AdminPage() {
             </button>
           </form>
 
-          <div className="mt-6 flex items-center justify-between border-t border-academy-slateLight pt-4 text-xs text-academy-slate">
+          <div className="mt-6 flex items-center justify-between border-t border-academy-slateLight pt-4 text-xs font-bold uppercase text-academy-slate">
             <Link
               to="/"
-              className="inline-flex items-center gap-1.5 font-semibold text-academy-indigo hover:underline"
+              className="inline-flex items-center gap-1.5 font-bold text-academy-indigo hover:underline"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
               Back to School Website
             </Link>
             <span>MongoDB Atlas Ready</span>
           </div>
-          <p className="mt-3 text-center text-[11px] font-semibold text-academy-indigo/80">
-            Developed by Er Namish Srivastava
-          </p>
+          <div className="mt-4 rounded-2xl border-2 border-academy-indigo/30 bg-academy-parchment px-4 py-2.5 text-center text-[11px] font-bold uppercase text-academy-indigo">
+            <p>DEVELOPED BY ER NAMISH SRIVASTAVA</p>
+            <a
+              href="mailto:SNAMISH44@GMAIL.COM"
+              className="mt-0.5 block text-academy-crimson underline underline-offset-2"
+            >
+              SNAMISH44@GMAIL.COM
+            </a>
+          </div>
         </motion.div>
       </div>
     );
@@ -850,10 +856,19 @@ export function AdminPage() {
           )}
         </div>
       </main>
-      <footer className="mt-8 border-t border-academy-indigo/10 bg-academy-indigoDeep py-5 text-center text-xs text-white/75">
-        <p className="font-semibold text-academy-goldLight">
-          Developed by Er Namish Srivastava
-        </p>
+      <footer className="mt-8 border-t border-academy-indigo/10 bg-academy-indigoDeep px-4 py-5 text-center text-xs font-bold uppercase text-white">
+        <div className="inline-flex flex-col items-center gap-1 rounded-2xl border-2 border-academy-gold bg-white/5 px-5 py-2.5 sm:flex-row sm:gap-3">
+          <span className="text-academy-goldLight">
+            DEVELOPED BY ER NAMISH SRIVASTAVA
+          </span>
+          <span className="hidden text-white/40 sm:inline">|</span>
+          <a
+            href="mailto:SNAMISH44@GMAIL.COM"
+            className="text-white underline decoration-academy-gold/60 underline-offset-4 hover:text-academy-goldLight"
+          >
+            SNAMISH44@GMAIL.COM
+          </a>
+        </div>
       </footer>
     </div>
   );
