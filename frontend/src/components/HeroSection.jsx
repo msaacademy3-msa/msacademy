@@ -56,8 +56,21 @@ export function HeroSection({ onOpenAdmission, settings }) {
           alt="M.S. Academy Campus Building in Musaila Khurd, Deoria"
           className="h-full w-full scale-105 object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#121629]/92 via-[#121629]/68 to-[#121629]/30" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#121629]/80 via-transparent to-[#121629]/45" />
+        {/* Strong left-to-right dark indigo scrim for crisp white text over the white facade */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(90deg, rgba(14, 10, 44, 0.95) 0%, rgba(18, 12, 56, 0.88) 44%, rgba(18, 12, 56, 0.48) 76%, rgba(18, 12, 56, 0.28) 100%)',
+          }}
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(180deg, rgba(14, 10, 44, 0.55) 0%, rgba(14, 10, 44, 0.12) 45%, rgba(14, 10, 44, 0.72) 100%)',
+          }}
+        />
       </div>
 
       {/* Floating Admin Panel Pill (top-right inside hero) */}
@@ -68,7 +81,7 @@ export function HeroSection({ onOpenAdmission, settings }) {
       >
         <Link
           to="/admin"
-          className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold text-white/95 backdrop-blur-md transition-colors hover:border-academy-gold hover:bg-white/20"
+          className="inline-flex items-center gap-2 rounded-full border border-white/35 bg-academy-indigoDeep/80 px-4 py-2 text-xs font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:border-academy-gold hover:bg-academy-indigoDeep"
         >
           <ShieldCheck className="h-3.5 w-3.5 text-academy-goldLight" />
           Admin Panel
@@ -78,19 +91,19 @@ export function HeroSection({ onOpenAdmission, settings }) {
       {/* Left-aligned Editorial Content */}
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <div className="hero-ltr mb-5 inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.26em] text-academy-goldLight/95 sm:text-xs">
+          <div className="hero-ltr mb-5 inline-flex items-center gap-2.5 rounded-full border border-academy-gold/45 bg-academy-indigoDeep/80 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.22em] text-academy-goldLight shadow-md backdrop-blur-sm sm:text-xs">
             <Sparkles className="h-3.5 w-3.5 text-academy-gold" />
             <span>Musaila Khurd, Deoria • CBSE English Medium</span>
           </div>
 
-          <h1 className="hero-ltr font-display text-5xl font-bold leading-[1.03] tracking-tight text-white sm:text-7xl lg:text-[5rem]">
+          <h1 className="hero-ltr font-display text-5xl font-bold leading-[1.03] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.75)] sm:text-7xl lg:text-[5rem]">
             Dedicated to{' '}
-            <span className="italic text-[#F6D58E]">excellence,</span>
+            <span className="italic text-[#FFE066]">excellence,</span>
             <br />
             in Musaila Khurd.
           </h1>
 
-          <p className="hero-ltr mt-6 max-w-xl text-sm leading-relaxed text-white/85 sm:text-lg">
+          <p className="hero-ltr mt-6 max-w-xl text-sm font-medium leading-relaxed text-white/95 drop-shadow-[0_2px_12px_rgba(0,0,0,0.75)] sm:text-lg">
             {schoolName} is a CBSE-based English Medium School in Deoria educating students
             from Nursery to Class XII — guided by Courage, Fortitude, and Patience across 3
             prominent branches.
@@ -111,7 +124,7 @@ export function HeroSection({ onOpenAdmission, settings }) {
               href="#branches"
               whileHover={{ scale: 1.03, x: 3 }}
               whileTap={{ scale: 0.97 }}
-              className="inline-flex items-center justify-center rounded-full border border-white/35 bg-white/10 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-colors hover:bg-white/20 sm:text-base"
+              className="inline-flex items-center justify-center rounded-full border border-white/45 bg-academy-indigoDeep/75 px-7 py-3.5 text-sm font-bold text-white shadow-lg backdrop-blur-md transition-colors hover:bg-academy-indigoDeep sm:text-base"
             >
               Discover {schoolName}
             </motion.a>
