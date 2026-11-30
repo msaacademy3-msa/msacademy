@@ -11,24 +11,30 @@ import {
 import { gsap, prefersReducedMotion } from '../lib/gsap';
 import { SCHOOL_INFO } from '../data/school';
 
-const COMMUNITY_VOICES = [
+const LEADERSHIP_MESSAGES = [
   {
+    badge: 'Director',
     quote:
-      'M.S. Academy gives our children strong English-medium CBSE schooling right here in Musaila Khurd so families do not need to send young kids far away.',
-    name: 'Parent Community',
-    role: 'Musaila Khurd • Khukhundu, Deoria',
+      'Our vision for M.S. Academy is to deliver strong, value-rooted English-medium education right in Musaila Khurd and across our Hillwoods branches in Deoria—empowering every child to grow with Courage, Fortitude, and Patience.',
+    name: 'Anand Srivastava (Sonu)',
+    role: 'Director • M.S. Academy & Hillwoods Group',
+    accent: 'bg-academy-indigo text-academy-goldLight',
   },
   {
+    badge: 'Administrative',
     quote:
-      'Teachers focus on discipline, handwriting, and stage confidence alongside academics — from cultural functions to educational school tours.',
-    name: 'Deoria Guardians',
-    role: '4.9 ★ Justdial Community Feedback',
+      'We are committed to disciplined campus operations, safe school transport, modern classroom infrastructure, and transparent communication with parents across every branch in Deoria.',
+    name: 'Er. Anurag Shankar',
+    role: 'Administrative Head • M.S. Academy',
+    accent: 'bg-academy-emerald text-white',
   },
   {
+    badge: 'Principal',
     quote:
-      'With M.S. Academy as the mother branch and Hillwoods Academy at C.C. Road & Saket Nagar, students get consistent values across Deoria.',
-    name: 'Alumni & Families',
-    role: 'M.S. & Hillwoods Network',
+      'In every classroom from Nursery to Senior classes, our dedicated teachers nurture curiosity, spoken English confidence, moral integrity, and consistent academic excellence.',
+    name: 'Principal',
+    role: 'Office of the Principal • M.S. Academy, Musaila Khurd',
+    accent: 'bg-academy-crimson text-white',
   },
 ];
 
@@ -108,30 +114,37 @@ export function CommunityVoicesSection({ settings }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <span className="text-xs font-extrabold uppercase tracking-[0.18em] text-academy-crimson">
-            Voices From M.S. Academy
+            Leadership &amp; Vision
           </span>
           <h2 className="mx-auto mt-3 max-w-2xl font-display text-3xl font-bold text-academy-indigo sm:text-5xl">
-            What our families say
+            Our Message
           </h2>
         </div>
 
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
-          {COMMUNITY_VOICES.map((item) => (
+          {LEADERSHIP_MESSAGES.map((item) => (
             <motion.div
               key={item.name}
               whileHover={{ y: -8, scale: 1.01 }}
               transition={{ type: 'spring', stiffness: 300, damping: 22 }}
               className="voice-ltr flex h-full flex-col rounded-2xl border border-academy-indigo/10 bg-white p-8 shadow-sm transition-shadow hover:border-academy-gold/60 hover:shadow-xl"
             >
-              <Quote className="h-7 w-7 text-academy-gold" strokeWidth={1.5} />
+              <div className="flex items-center justify-between gap-2">
+                <Quote className="h-7 w-7 text-academy-gold" strokeWidth={1.5} />
+                <span
+                  className={`rounded-full px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider ${item.accent}`}
+                >
+                  {item.badge}
+                </span>
+              </div>
               <p className="mt-5 flex-1 text-[15px] leading-relaxed text-academy-slate">
                 &ldquo;{item.quote}&rdquo;
               </p>
               <div className="mt-6 border-t border-academy-indigo/10 pt-4">
-                <p className="font-display text-lg font-bold text-academy-indigo">
+                <p className="font-display text-xl font-bold text-academy-indigo">
                   {item.name}
                 </p>
-                <p className="text-xs font-semibold uppercase tracking-wider text-academy-slate">
+                <p className="mt-0.5 text-xs font-bold uppercase tracking-wider text-academy-slate">
                   {item.role}
                 </p>
               </div>
