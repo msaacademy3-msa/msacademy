@@ -1,6 +1,15 @@
 import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { MapPin, Building2, CheckCircle2, Phone, Mail, School } from 'lucide-react';
+import {
+  MapPin,
+  Building2,
+  CheckCircle2,
+  Phone,
+  Mail,
+  School,
+  Globe,
+  ExternalLink,
+} from 'lucide-react';
 import { gsap, prefersReducedMotion } from '../lib/gsap';
 import { SCHOOL_BRANCHES } from '../data/school';
 
@@ -46,8 +55,16 @@ export function BranchesSection({ onSelectBranchInquiry }) {
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-academy-slate sm:text-base">
             Led by our mother campus <strong>M. S. Academy (Musaila Khurd)</strong> alongside
-            our <strong>Hillwoods Academy</strong> branches at <strong>C.C. Road</strong> and{' '}
-            <strong>Saket Nagar</strong>, Deoria.
+            our <strong>Hillwoods Academy</strong> branches at{' '}
+            <a
+              href="https://hillwoodacademy.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold text-academy-crimson underline decoration-academy-crimson/40 underline-offset-4 hover:text-academy-indigo"
+            >
+              C.C. Road
+            </a>{' '}
+            and <strong>Saket Nagar</strong>, Deoria.
           </p>
         </div>
 
@@ -150,18 +167,44 @@ export function BranchesSection({ onSelectBranchInquiry }) {
                     <Mail className="h-3.5 w-3.5 text-amber-600" />
                     {branch.email}
                   </a>
+                  {branch.websiteUrl && (
+                    <a
+                      href={branch.websiteUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2.5 flex items-center gap-1.5 text-xs font-bold text-academy-indigo hover:text-academy-crimson hover:underline"
+                    >
+                      <Globe className="h-3.5 w-3.5 text-academy-emerald" />
+                      <span>Visit Website: hillwoodacademy.vercel.app</span>
+                      <ExternalLink className="h-3 w-3" />
+                    </a>
+                  )}
                 </div>
               </div>
 
-              <motion.button
-                type="button"
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-                onClick={() => onSelectBranchInquiry(branch.optionValue)}
-                className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-academy-crimson px-5 py-3 text-sm font-bold text-white shadow-md transition-colors hover:bg-rose-700"
-              >
-                Inquire for this Branch
-              </motion.button>
+              <div className="mt-6 flex flex-col gap-2.5">
+                {branch.websiteUrl && (
+                  <a
+                    href={branch.websiteUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-academy-indigo/20 bg-academy-parchment px-5 py-2.5 text-sm font-bold text-academy-indigo transition-colors hover:border-academy-indigo hover:bg-academy-indigo hover:text-white"
+                  >
+                    <Globe className="h-4 w-4" />
+                    Visit Branch Website
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                )}
+                <motion.button
+                  type="button"
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
+                  onClick={() => onSelectBranchInquiry(branch.optionValue)}
+                  className="inline-flex w-full items-center justify-center rounded-full bg-academy-crimson px-5 py-3 text-sm font-bold text-white shadow-md transition-colors hover:bg-rose-700"
+                >
+                  Inquire for this Branch
+                </motion.button>
+              </div>
             </motion.article>
           ))}
         </div>

@@ -83,9 +83,18 @@ export function AboutPurposeSection({ onOpenAdmission }) {
             </p>
             <p className="mt-4 text-sm leading-relaxed text-academy-slate sm:text-base">
               With our founding mother branch in <strong>Musaila Khurd (Khukhundu)</strong> and
-              sister campuses at <strong>Hillwoods Academy (C.C. Road &amp; Saket Nagar)</strong>,
-              families across rural and town Deoria receive dependable English-medium
-              education rooted in <strong>Courage, Fortitude, and Patience</strong>.
+              sister campuses at{' '}
+              <a
+                href="https://hillwoodacademy.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-academy-crimson underline decoration-academy-crimson/40 underline-offset-4 hover:text-academy-indigo"
+              >
+                Hillwoods Academy (C.C. Road)
+              </a>{' '}
+              and <strong>Hillwoods Academy (Saket Nagar)</strong>, families across rural and
+              town Deoria receive dependable English-medium education rooted in{' '}
+              <strong>Courage, Fortitude, and Patience</strong>.
             </p>
 
             <motion.button

@@ -260,8 +260,17 @@ export function StandardsAndLevelsSection({ onSelectGradeInquiry, settings }) {
                       </h3>
                       <p className="mt-3 text-sm leading-relaxed text-academy-slate sm:text-base">
                         Parents can submit an online admission inquiry below or visit any of
-                        our 3 campuses (Musaila Khurd, C.C. Road Uma Nagar, or Saket Nagar) for
-                        registration, interaction, and transport route confirmation.
+                        our 3 campuses (Musaila Khurd,{' '}
+                        <a
+                          href="https://hillwoodacademy.vercel.app/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-bold text-academy-crimson underline decoration-academy-crimson/40 underline-offset-4 hover:text-academy-indigo"
+                        >
+                          C.C. Road Uma Nagar
+                        </a>
+                        , or Saket Nagar) for registration, interaction, and transport route
+                        confirmation.
                       </p>
                     </div>
                     <button

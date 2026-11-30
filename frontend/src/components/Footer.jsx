@@ -89,8 +89,16 @@ export function Footer({ settings }) {
                 </span>
               </p>
               <p className="pl-6 text-xs font-bold text-white/80">
-                <strong className="text-academy-goldLight">2nd Branch:</strong> Hillwoods
-                Academy, C.C. Road, Uma Nagar, Deoria
+                <strong className="text-academy-goldLight">2nd Branch:</strong>{' '}
+                <a
+                  href="https://hillwoodacademy.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 underline decoration-academy-gold/60 underline-offset-4 hover:text-academy-goldLight"
+                >
+                  Hillwoods Academy, C.C. Road, Uma Nagar, Deoria
+                  <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-academy-gold" />
+                </a>
               </p>
               <p className="pl-6 text-xs font-bold text-white/80">
                 <strong className="text-academy-goldLight">3rd Branch:</strong> Hillwoods

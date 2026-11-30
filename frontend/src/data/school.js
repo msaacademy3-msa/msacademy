@@ -267,6 +267,7 @@ export const SCHOOL_BRANCHES = [
     ],
     phones: ['+91 77030 17100', '+91 77030 17200', '+91 77030 17300'],
     email: 'info@hillwoodsacademy.in',
+    websiteUrl: 'https://hillwoodacademy.vercel.app/',
     accent: '#F5B700',
     badgeClass: 'border-amber-300 bg-amber-50 text-amber-900',
     optionValue: 'Hillwoods Academy — C.C. Road (2nd Branch)',
