@@ -9,7 +9,7 @@ export function AdmissionsSection({ selectedGrade, selectedBranch, settings }) {
 
   const address = settings?.address || SCHOOL_INFO.fullAddress;
   const email = settings?.email || SCHOOL_INFO.email;
-  const phone = settings?.phone || SCHOOL_INFO.phone;
+  const phone = settings?.phone || '+91 94530 17200';
   const officeHours = settings?.officeHours || SCHOOL_INFO.officeHours;
   const justdialUrl = settings?.justdialUrl || SCHOOL_INFO.links.justdial;
   const rating = settings?.justdialRating || SCHOOL_INFO.justdialRating;

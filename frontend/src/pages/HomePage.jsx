@@ -55,10 +55,10 @@ export function HomePage() {
       <main>
         <HeroSection onOpenAdmission={() => openAdmission()} settings={homeData.settings} />
         <NoticeTicker notices={homeData.notices} />
-        <StatsAndMotto />
         <BranchesSection
           onSelectBranchInquiry={(branch) => openAdmission({ branch })}
         />
+        <StatsAndMotto />
         <AcademicsSection
           onSelectGradeInquiry={(grade) => openAdmission({ grade })}
           notices={homeData.notices}
