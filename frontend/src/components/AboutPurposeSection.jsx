@@ -82,8 +82,16 @@ export function AboutPurposeSection({ onOpenAdmission }) {
               {SCHOOL_INFO.mission}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-academy-slate sm:text-base">
-              With our founding mother branch in <strong>Musaila Khurd (Khukhundu)</strong> and
-              sister campuses at{' '}
+              With our founding mother branch in{' '}
+              <a
+                href="https://msacademy-ms.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-academy-indigo underline decoration-academy-indigo/40 underline-offset-4 hover:text-academy-crimson"
+              >
+                Musaila Khurd (Khukhundu)
+              </a>{' '}
+              and sister campuses at{' '}
               <a
                 href="https://hillwoodacademy.vercel.app/"
                 target="_blank"
@@ -92,9 +100,17 @@ export function AboutPurposeSection({ onOpenAdmission }) {
               >
                 Hillwoods Academy (C.C. Road)
               </a>{' '}
-              and <strong>Hillwoods Academy (Saket Nagar)</strong>, families across rural and
-              town Deoria receive dependable English-medium education rooted in{' '}
-              <strong>Courage, Fortitude, and Patience</strong>.
+              and{' '}
+              <a
+                href="https://hillwoodsacademy2.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-academy-crimson underline decoration-academy-crimson/40 underline-offset-4 hover:text-academy-indigo"
+              >
+                Hillwoods Academy (Saket Nagar)
+              </a>
+              , families across rural and town Deoria receive dependable English-medium
+              education rooted in <strong>Courage, Fortitude, and Patience</strong>.
             </p>
 
             <motion.button

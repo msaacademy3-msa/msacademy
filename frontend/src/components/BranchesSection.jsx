@@ -54,8 +54,16 @@ export function BranchesSection({ onSelectBranchInquiry }) {
             M. S. Academy &amp; Hillwoods Network
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-academy-slate sm:text-base">
-            Led by our mother campus <strong>M. S. Academy (Musaila Khurd)</strong> alongside
-            our <strong>Hillwoods Academy</strong> branches at{' '}
+            Led by our mother campus{' '}
+            <a
+              href="https://msacademy-ms.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold text-academy-indigo underline decoration-academy-indigo/40 underline-offset-4 hover:text-academy-crimson"
+            >
+              M. S. Academy (Musaila Khurd)
+            </a>{' '}
+            alongside our <strong>Hillwoods Academy</strong> branches at{' '}
             <a
               href="https://hillwoodacademy.vercel.app/"
               target="_blank"
@@ -64,7 +72,16 @@ export function BranchesSection({ onSelectBranchInquiry }) {
             >
               C.C. Road
             </a>{' '}
-            and <strong>Saket Nagar</strong>, Deoria.
+            and{' '}
+            <a
+              href="https://hillwoodsacademy2.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold text-academy-crimson underline decoration-academy-crimson/40 underline-offset-4 hover:text-academy-indigo"
+            >
+              Saket Nagar
+            </a>
+            , Deoria.
           </p>
         </div>
 
@@ -175,7 +192,11 @@ export function BranchesSection({ onSelectBranchInquiry }) {
                       className="mt-2.5 flex items-center gap-1.5 text-xs font-bold text-academy-indigo hover:text-academy-crimson hover:underline"
                     >
                       <Globe className="h-3.5 w-3.5 text-academy-emerald" />
-                      <span>Visit Website: hillwoodacademy.vercel.app</span>
+                      <span>
+                        Visit Website:{' '}
+                        {branch.websiteLabel ||
+                          branch.websiteUrl.replace(/^https?:\/\/|\/$/g, '')}
+                      </span>
                       <ExternalLink className="h-3 w-3" />
                     </a>
                   )}

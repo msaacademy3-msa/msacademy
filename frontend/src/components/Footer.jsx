@@ -85,7 +85,16 @@ export function Footer({ settings }) {
               <p className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-academy-gold" />
                 <span>
-                  <strong className="text-white">Mother Branch:</strong> {address}
+                  <strong className="text-white">Mother Branch:</strong>{' '}
+                  <a
+                    href="https://msacademy-ms.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 underline decoration-academy-gold/60 underline-offset-4 hover:text-academy-goldLight"
+                  >
+                    {address}
+                    <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-academy-gold" />
+                  </a>
                 </span>
               </p>
               <p className="pl-6 text-xs font-bold text-white/80">
@@ -101,8 +110,16 @@ export function Footer({ settings }) {
                 </a>
               </p>
               <p className="pl-6 text-xs font-bold text-white/80">
-                <strong className="text-academy-goldLight">3rd Branch:</strong> Hillwoods
-                Academy, Saket Nagar, Deoria
+                <strong className="text-academy-goldLight">3rd Branch:</strong>{' '}
+                <a
+                  href="https://hillwoodsacademy2.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 underline decoration-academy-gold/60 underline-offset-4 hover:text-academy-goldLight"
+                >
+                  Hillwoods Academy, Saket Nagar, Deoria
+                  <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-academy-gold" />
+                </a>
               </p>
               <p className="flex items-center gap-2.5 pt-1">
                 <Mail className="h-4 w-4 shrink-0 text-academy-gold" />

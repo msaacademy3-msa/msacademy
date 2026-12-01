@@ -260,7 +260,16 @@ export function StandardsAndLevelsSection({ onSelectGradeInquiry, settings }) {
                       </h3>
                       <p className="mt-3 text-sm leading-relaxed text-academy-slate sm:text-base">
                         Parents can submit an online admission inquiry below or visit any of
-                        our 3 campuses (Musaila Khurd,{' '}
+                        our 3 campuses (
+                        <a
+                          href="https://msacademy-ms.vercel.app/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-bold text-academy-indigo underline decoration-academy-indigo/40 underline-offset-4 hover:text-academy-crimson"
+                        >
+                          Musaila Khurd
+                        </a>
+                        ,{' '}
                         <a
                           href="https://hillwoodacademy.vercel.app/"
                           target="_blank"
@@ -269,8 +278,16 @@ export function StandardsAndLevelsSection({ onSelectGradeInquiry, settings }) {
                         >
                           C.C. Road Uma Nagar
                         </a>
-                        , or Saket Nagar) for registration, interaction, and transport route
-                        confirmation.
+                        , or{' '}
+                        <a
+                          href="https://hillwoodsacademy2.vercel.app/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-bold text-academy-crimson underline decoration-academy-crimson/40 underline-offset-4 hover:text-academy-indigo"
+                        >
+                          Saket Nagar
+                        </a>
+                        ) for registration, interaction, and transport route confirmation.
                       </p>
                     </div>
                     <button

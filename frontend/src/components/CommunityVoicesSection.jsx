@@ -21,11 +21,11 @@ const LEADERSHIP_MESSAGES = [
     accent: 'bg-academy-indigo text-academy-goldLight',
   },
   {
-    badge: 'Administrative',
+    badge: 'Administrator',
     quote:
       'We are committed to disciplined campus operations, safe school transport, modern classroom infrastructure, and transparent communication with parents across every branch in Deoria.',
     name: 'Er. Anurag Shankar',
-    role: 'Administrative Head • M.S. Academy',
+    role: 'Administrator • M.S. Academy',
     accent: 'bg-academy-emerald text-white',
   },
   {
